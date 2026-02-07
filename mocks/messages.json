@@ -1,0 +1,9 @@
+[
+  {
+    "id": "m1",
+    "conversationId": "1",
+    "sender": "customer",
+    "content": "I need help with my order",
+    "timestamp": "2026-01-14T09:30:00Z"
+  }
+]
